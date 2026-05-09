@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashikur</title>
+    <link rel="stylesheet" href="asset/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />    
+    <link rel="stylesheet" href="asset/css/style.css">
+    <link rel="stylesheet" href="asset/css/responsive.css">
+</head>
+<body>
+    <!-- Header Section Start -->
+  <header>
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="./index.html"><img src="./asset/images/ASHIKUR.png" alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span><i class="fa-solid fa-bars-staggered"></i></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="./index.html">HOME</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="./about.html">ABOUT</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="./project.html">PROJECTS</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="./blog.html">BLOGES</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="./contact.html">CONTACT</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  </header>
+    <!-- Header Section End  -->
+
+    <!-- Blog Banner Section Start -->
+    <section id="blog-banner" class="py-5 position-relative overflow-hidden" style="background: url('./asset/images/banner.png') no-repeat center center; background-size: cover; min-height: 400px; display: flex; align-items: center;">
+        <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(to right, rgba(0,0,0,0.8), rgba(0,0,0,0.2));"></div>
+        <div class="container position-relative z-index-1">
+            <div class="row">
+                <div class="col-lg-7 text-start text-white">
+                    <span class="badge bg-warning text-dark px-3 py-2 mb-3 fw-bold letter-spacing-1">OUR JOURNAL</span>
+                    <h1 class="display-2 fw-bold mb-3">Explore the world of <span class="text-warning">Design & Tech</span></h1>
+                    <p class="lead text-white-50 mb-4">Deep dives into UI/UX, development trends, and creative strategies to help you build better digital products.</p>
+                    <div class="search-box-banner d-flex gap-2" style="max-width: 700px;">
+                        <input type="text" class="form-control py-3 px-4 rounded-pill border-0 shadow" placeholder="Search articles...">
+                        <button class="btn btn-warning px-4 text-dark rounded-pill fw-bold shadow"> Search <i class="fas fa-search"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Blog Banner Section End -->
+
+    <!-- Blog Listing Section Start -->
+    <section id="blog-section" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <button class="btn btn-warning rounded-pill px-4 mb-3 fw-bold text-uppercase small shadow-sm" style="font-size: 12px; pointer-events: none;">Our Blog</button>
+                <h2 class="section-title text-center mx-auto gradient-text">Latest Stories</h2>
+                <p class="text-muted">Exploring the intersection of design, technology, and creativity.</p>
+            </div>
+
+            <div class="row">
+                <!-- Blog 1 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="glass-card p-0 overflow-hidden hover-up h-100 shadow-sm border-0 bg-white">
+                        <div class="position-relative">
+                            <img src="./asset/images/blog image 11.png" class="img-fluid w-100" alt="Blog 1" style="height: 220px; object-fit: cover;">
+                            <span class="position-absolute bottom-0 start-0 m-3 premium-tag bg-warning text-dark border-0">UI/UX</span>
+                        </div>
+                        <div class="p-4">
+                            <div class="mb-2"><small class="text-muted">June 02, 2024 • 8 min read</small></div>
+                            <h5 class="fw-bold mb-3"><a href="./single-blog.html" class="text-decoration-none text-dark hover-warning">The Future of UI Design in 2024</a></h5>
+                            <p class="small text-muted mb-4">How AI and spatial computing are changing our interfaces...</p>
+                            <a href="./single-blog.html" class="text-dark fw-bold text-decoration-none small">READ MORE <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog 2 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="glass-card p-0 overflow-hidden hover-up h-100 shadow-sm border-0 bg-white">
+                        <div class="position-relative">
+                            <img src="./asset/images/blog image 2.png" class="img-fluid w-100" alt="Blog 2" style="height: 220px; object-fit: cover;">
+                            <span class="position-absolute bottom-0 start-0 m-3 premium-tag bg-warning text-dark border-0">Web Dev</span>
+                        </div>
+                        <div class="p-4">
+                            <div class="mb-2"><small class="text-muted">May 28, 2024 • 5 min read</small></div>
+                            <h5 class="fw-bold mb-3"><a href="./single-blog.html" class="text-decoration-none text-dark hover-warning">Responsive Portfolios with CSS</a></h5>
+                            <p class="small text-muted mb-4">Master the art of scalable layouts for every device...</p>
+                            <a href="./single-blog.html" class="text-dark fw-bold text-decoration-none small">READ MORE <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog 3 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="glass-card p-0 overflow-hidden hover-up h-100 shadow-sm border-0 bg-white">
+                        <div class="position-relative">
+                            <img src="./asset/images/blog imge 3.png" class="img-fluid w-100" alt="Blog 3" style="height: 220px; object-fit: cover;">
+                            <span class="position-absolute bottom-0 start-0 m-3 premium-tag bg-warning text-dark border-0">Research</span>
+                        </div>
+                        <div class="p-4">
+                            <div class="mb-2"><small class="text-muted">May 20, 2024 • 10 min read</small></div>
+                            <h5 class="fw-bold mb-3"><a href="./single-blog.html" class="text-decoration-none text-dark hover-warning">Mastering User Interviews</a></h5>
+                            <p class="small text-muted mb-4">Extracting deep insights from your target audience...</p>
+                            <a href="./single-blog.html" class="text-dark fw-bold text-decoration-none small">READ MORE <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog 4 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="glass-card p-0 overflow-hidden hover-up h-100 shadow-sm border-0 bg-white">
+                        <div class="position-relative">
+                            <img src="./asset/images/blog image 4.png" class="img-fluid w-100" alt="Blog 4" style="height: 220px; object-fit: cover;">
+                            <span class="position-absolute bottom-0 start-0 m-3 premium-tag bg-warning text-dark border-0">Branding</span>
+                        </div>
+                        <div class="p-4">
+                            <div class="mb-2"><small class="text-muted">May 15, 2024 • 6 min read</small></div>
+                            <h5 class="fw-bold mb-3"><a href="./single-blog.html" class="text-decoration-none text-dark hover-warning">Visual Identity for Startups</a></h5>
+                            <p class="small text-muted mb-4">Building a brand that stands out in a crowded market...</p>
+                            <a href="./single-blog.html" class="text-dark fw-bold text-decoration-none small">READ MORE <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog 5 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="glass-card p-0 overflow-hidden hover-up h-100 shadow-sm border-0 bg-white">
+                        <div class="position-relative">
+                            <img src="./asset/images/Group 199.png" class="img-fluid w-100" alt="Blog 5" style="height: 220px; object-fit: cover;">
+                            <span class="position-absolute bottom-0 start-0 m-3 premium-tag bg-warning text-dark border-0">Figma</span>
+                        </div>
+                        <div class="p-4">
+                            <div class="mb-2"><small class="text-muted">May 05, 2024 • 12 min read</small></div>
+                            <h5 class="fw-bold mb-3"><a href="./single-blog.html" class="text-decoration-none text-dark hover-warning">Advanced Auto Layout Tips</a></h5>
+                            <p class="small text-muted mb-4">Speed up your workflow with these Figma hidden gems...</p>
+                            <a href="./single-blog.html" class="text-dark fw-bold text-decoration-none small">READ MORE <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog 6 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="glass-card p-0 overflow-hidden hover-up h-100 shadow-sm border-0 bg-white">
+                        <div class="position-relative">
+                            <img src="./asset/images/Group 206.png" class="img-fluid w-100" alt="Blog 6" style="height: 220px; object-fit: cover;">
+                            <span class="position-absolute bottom-0 start-0 m-3 premium-tag bg-warning text-dark border-0">Typography</span>
+                        </div>
+                        <div class="p-4">
+                            <div class="mb-2"><small class="text-muted">Apr 28, 2024 • 4 min read</small></div>
+                            <h5 class="fw-bold mb-3"><a href="./single-blog.html" class="text-decoration-none text-dark hover-warning">The Art of Minimalist Fonts</a></h5>
+                            <p class="small text-muted mb-4">Choosing the right typeface for a premium feel...</p>
+                            <a href="./single-blog.html" class="text-dark fw-bold text-decoration-none small">READ MORE <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog 7 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="glass-card p-0 overflow-hidden hover-up h-100 shadow-sm border-0 bg-white">
+                        <div class="position-relative">
+                            <img src="./asset/images/banner.png" class="img-fluid w-100" alt="Blog 7" style="height: 220px; object-fit: cover;">
+                            <span class="position-absolute bottom-0 start-0 m-3 premium-tag bg-warning text-dark border-0">DevOps</span>
+                        </div>
+                        <div class="p-4">
+                            <div class="mb-2"><small class="text-muted">Apr 15, 2024 • 9 min read</small></div>
+                            <h5 class="fw-bold mb-3"><a href="./single-blog.html" class="text-decoration-none text-dark hover-warning">Deploying with Confidence</a></h5>
+                            <p class="small text-muted mb-4">Essential tools for a seamless deployment process...</p>
+                            <a href="./single-blog.html" class="text-dark fw-bold text-decoration-none small">READ MORE <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog 8 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="glass-card p-0 overflow-hidden hover-up h-100 shadow-sm border-0 bg-white">
+                        <div class="position-relative">
+                            <img src="./asset/images/blog image 11.png" class="img-fluid w-100" alt="Blog 8" style="height: 220px; object-fit: cover;">
+                            <span class="position-absolute bottom-0 start-0 m-3 premium-tag bg-warning text-dark border-0">SaaS</span>
+                        </div>
+                        <div class="p-4">
+                            <div class="mb-2"><small class="text-muted">Apr 02, 2024 • 15 min read</small></div>
+                            <h5 class="fw-bold mb-3"><a href="./single-blog.html" class="text-decoration-none text-dark hover-warning">Designing Enterprise SaaS</a></h5>
+                            <p class="small text-muted mb-4">Challenges and solutions in large scale dashboards...</p>
+                            <a href="./single-blog.html" class="text-dark fw-bold text-decoration-none small">READ MORE <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="text-center py-5">
+                <nav aria-label="Page navigation">
+                    <ul class="pagination justify-content-center">
+                        <li class="page-item disabled"><a class="page-link" href="#">Previous</a></li>
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">Next</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Listing Section End -->
+
+
+
+
+    <!-- *Footer Section Start* -->
+    <footer id="footer-section">
+        <div class="container">
+            <div class="row d-flex justify-content-between">
+                <div class="col-lg-3 footer-1">
+                    <img src="./asset/images/ASHIKUR (1).png" alt="">
+                    <img class="vector" src="./asset/images/Vector 5.png" alt="">
+                    <img class="ellipse" src="./asset/images/Ellipse 36.png" alt="">
+                </div>
+                <div class="col-lg-4 footer-2">
+                    <h2>Let's work together</h2>
+                    <p>You can express yourself however you want and whenever you want, for free. You can customize a template or make your own.</p>
+                </div>
+                <div class="col-lg-5 footer-3">
+                    <a class="btn btn-primary send" href="./contact.html">Lets talk <span><i class="fas fa-paper-plane"></i></span></a>
+                    <img class="Polygon" src="./asset/images/Polygon 2.png" alt="">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-6 col-lg-3 footer-1">
+                    <ul>
+                        <li>Call:</li>
+                        <li><a href="tel:+9984748473833">+9984748473833</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-4 footer-2">
+                    <ul>
+                        <li>Email</li>
+                        <li><a href="mailto:codewithshahrear@gmail.com">codewithshahrear@gmail.com</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-5 footer-3">
+                    <ul>
+                        <li class="follow">Follow Me:</li>
+                        <li><a href="#"><i class="fab fa-behance"></i></a></li>
+                        <li><a href="#"><i class="fab fa-facebook"></i></a></li>
+                        <li><a href="#"><i class="fab fa-dribbble"></i></a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <section class="footer-bottom">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <p>All Right Reserved by &copy; <a href="https://www.linkedin.com/in/shahrearemon/" target="_blank">Shahrear Emon</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- *Footer Section End* -->
+
+    <script src="asset/js/bootstrap.min.js"></script>
+</body>
+</html>

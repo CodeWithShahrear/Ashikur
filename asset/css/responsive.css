@@ -1,0 +1,383 @@
+@media (min-width: 576px) and (max-width: 768px){
+    /* *For timeline Section* */
+ section#timeline-section {
+    max-width: 90%;
+    margin: auto;
+}
+    .timeline {
+    border-left: 1px dashed #000;
+    padding: 0 30px;
+}
+.company-name{
+    border: none;
+}
+.company-name::before {
+    left: -50px;
+}
+.company-name {
+    padding: 0 0 20px 0;
+}
+.company-name h3 {
+    font-size: 25px;
+}
+.service-role h3 {
+    font-size: 30px;
+}
+.service-role p {
+    text-align: justify;
+    margin-bottom: 33px;
+}
+ /* *For timeline Section* */
+}
+@media (min-width: 320px) and (max-width: 575px){
+ /* **Hero Section */
+#banner {
+    padding: 50px 0 50px 0;
+}
+#banner h4{
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+#banner h1 {
+    font-size: 34px;
+    margin: 14px 0 8px 0;
+    padding: 0;
+
+}
+#banner p{
+    font-size: 15px;
+    line-height: 190%;
+    margin-bottom: 22px;
+}
+.btn {
+    padding: 8px 12px;
+    margin-right: 10px;
+}
+ .follow a{
+    margin-right: 7px;
+ }
+ .mouse {
+    display: none;
+}
+ 
+    /* *For timeline Section* */
+ section#timeline-section {
+    max-width: 90%;
+    margin: auto;
+}
+    .timeline {
+    border-left: 1px dashed #000;
+    padding: 0 30px;
+}
+.company-name{
+    border: none;
+}
+.company-name::before {
+    left: -50px;
+}
+.company-name {
+    padding: 0 0 20px 0;
+}
+.company-name h3 {
+    font-size: 25px;
+}
+.service-role h3 {
+    font-size: 30px;
+}
+.service-role p {
+    text-align: justify;
+    margin-bottom: 33px;
+}
+ /* *For timeline Section* */
+ /* *About Section* */
+ #about h2 {
+    font-size: 35px;
+    padding-top: 45px;
+}
+#about p {
+    font-size: 14px;
+    line-height: 171%;
+    margin-bottom: 38px;
+}
+.shape {
+    top: 0px;
+    right: 0;
+    transform: rotate(180deg);
+    width: 87px;
+}
+ /* *About Section* */
+
+ /* *Service Section* */
+ .service-item {
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.20);
+    padding: 16px 20px;
+    display: flex;
+    margin-bottom: 15px;
+}
+.service-image {
+    margin-right: 16px;
+}
+.service-item img {
+    width: 45px;
+}
+.service-item h3{
+    font-size: 14px;
+    line-height: 180%;
+    text-align: left;
+}
+.service-item p{
+    font-size: 12px;
+    line-height: 174%;
+    text-align: left;
+}
+ /* *Service Section End* */
+ /* *Branding Section Statrt* */
+ #branding h2 {
+    font-size: 24px;
+}
+#branding P{
+    font-size: 14px;
+    line-height: 180%;
+}
+#branding a {
+    margin-top: 23px;
+}
+.img-fluid {
+    height: auto;
+    width: 308px;
+    margin-bottom: -4px;
+}
+#branding .container {
+    padding: 25px 26px 0 32px;
+    width: 90%;
+}
+ /* *Branding Section End* */
+
+ /* *Help Section* */
+ .help-right h2 {
+    text-align: left !important;
+    font-size: 39px;
+}
+ .help-right p{
+    font-size: 15px;
+    line-height: 180%;
+    text-align: left !important;
+ }
+.counter{
+    justify-content: flex-start !important;
+}
+.counting h2{
+    font-size: 24px;
+    text-align: center;
+}
+.counting p{
+font-size: 10px;
+line-height: 180%;
+margin-right: 20px;
+margin-bottom: 38px;
+}
+ /* *Help Section End* */
+ /* *Exprart Area Start */
+ #expert-area {
+    padding: 0;
+}
+.expert-text h2 {
+    font-size: 24px;
+    margin-bottom: 26px;
+}
+.expert-text p{
+    font-size: 15px;
+}
+.expert-text a {
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+ /* *Exprart Area End */
+/* *Service section Start * */
+#my-service {
+    padding: 40px 0;
+}
+.service-heading h2 {
+    font-size: 24px;
+    text-align: left;
+}
+.service-heading p {
+    font-size: 13px;
+    text-align: left;
+    margin-bottom: 45px;
+}
+.card-box {
+    padding: 10px 10px;
+    display: flex;
+    margin: 15px 0;  
+    padding: 23px;
+}
+.card-middle{
+    transform: translateY(0);
+}
+.card-box-img {
+    margin-right: 10px;
+}
+.card-box h4 {
+    font-size: 24px;
+    text-align: left;
+    margin-bottom: 9px;
+}
+.card-box p {
+    font-size: 13px;
+    text-align: left;
+}
+/* *Service section End * */
+/* *Client-Section Start* */
+.client-heading h2 {
+    font-size: 24px;
+    text-align: left;
+}
+.client-heading p {
+    font-size: 13px;
+    text-align: left !important;
+}
+.client-review p {
+    font-size: 15px;
+    margin-top: 19px;
+}
+.client-review h5 {
+    font-size: 15px;
+    margin-left: 60px;
+    position: relative;
+}
+.client-review h5::before{
+    content: "";
+    position: absolute;
+    left: -44px;
+    top: 26px;
+    height: 1px;
+    width: 35px;
+    background: #000;
+}
+.client-review span {
+    font-size: 12px;
+    margin-left: 60px;
+}
+/* *Client-Section End* */
+/* *blog-section Start* */
+#blog-section {
+    padding-bottom: 50px;
+}
+#blog-section .heading h2{
+    text-align: left;
+    font-size: 25px;
+    margin-bottom: 50px;
+}
+.blog-image {
+    width: 40%;
+}
+.blog-text {
+    width: 60%;
+    padding: 0;
+}
+.blog-text p {
+    font-size: 10px;
+}
+.blog-text span {
+    font-size: 10px;
+}
+.blog-text h4 {
+    font-size: 13px;
+    height: 40px;
+}
+.blog-text a {
+    font-size: 12px;
+}
+/* *blog-section End* */
+/* *Newsletter section start* */
+#news-letter {
+    width: 90%;
+    margin: auto;
+    margin-bottom: 50px;
+}
+#news-letter .container {
+    padding: 30px 30px;
+}
+.news-text span {
+    font-size: 12px;
+}
+.news-text h2 {
+    font-size: 20px;
+}
+.news-text p {
+    font-size: 14px;
+}
+input.form-control {
+    width: 317px;
+    height: 47px;
+}
+input.btn.btn-primary {
+    height: 47px;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+/* *Newsletter section end* */
+/* *Footer Section Start* */
+#footer-section{
+    padding: 29px 17px;
+}
+.footer-1 img {
+    margin-bottom: 17px;
+    width: 114px;
+}
+.footer-2 h2 {
+    font-size: 18px;
+}
+.footer-2 p {
+    font-size: 13px;
+    margin-bottom: 43px;
+}
+.footer-3 {
+    text-align: left;
+}
+.footer-3 a.send {
+    padding: 8px 17px;
+    font-size: 10px;
+}
+img.ellipse {
+    display: none;
+}
+.col-lg-5.footer-3 {
+    height: 72px;
+}
+.footer-1 ul li {
+    font-size: 12px;
+}
+.footer-1 ul li {
+    font-size: 13px;
+}
+.footer-2 ul li {
+    font-size: 12px;
+}
+.footer-2 ul li a {
+    font-size: 13px;
+}
+.footer-3 ul li.follow {
+    font-size: 14px;
+}
+.footer-3 ul {
+    text-align: left;
+    margin-top: 30px;
+}
+.footer-3 ul li a {
+    height: 30px;
+    width: 30px;
+    line-height: 30px;
+    font-size: 12px;
+}
+.footer-1 ul li a {
+    font-size: 12px;
+}
+img.vector {
+    display: none;
+}
+/* *Footer Section End* */
+}
